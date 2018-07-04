@@ -124,7 +124,7 @@
  *   under their normal names, i.e. the unit test framework can be linked as \c
  *   -lboost_unit_test_framework. Other systems, however, have those libraries
  *   installed with special suffixes that denote the compiler version used to
- *   build the library. etc. On such a system, it will be necessar to assign
+ *   build the library. etc. On such a system, it will be necessary to assign
  *   the variable on the \c configure command line, for example: \c
  *   BOOST_SUFFIX=-gcc34. The boost libraries required only when building the
  *   unit tests.
