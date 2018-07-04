@@ -68,7 +68,7 @@ public:
     tmp.fd = fd;
     std::pair<pollfd*, pollfd*> i = std::equal_range(array, array + array_len, tmp, pollfd_less());
     if (i.first - i.second > 1)
-      throw std::logic_error("scheduler::pollvector: The interal poll array is broken!");
+      throw std::logic_error("scheduler::pollvector: The internal poll array is broken!");
     else if (i.first == i.second)
       return;
     else
